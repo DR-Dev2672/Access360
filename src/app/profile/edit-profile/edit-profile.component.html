@@ -1,0 +1,19 @@
+<section class="profile-page">
+  <h2>Edit Profile</h2>
+  <form (ngSubmit)="save()">
+    <label>
+      First Name
+      <input type="text" [(ngModel)]="profile.firstName" name="firstName" required />
+    </label>
+    <label>
+      Last Name
+      <input type="text" [(ngModel)]="profile.lastName" name="lastName" required />
+    </label>
+    <label>
+      Email
+      <input type="email" [(ngModel)]="profile.email" name="email" required />
+    </label>
+    <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <button type="submit">Save</button>
+  </form>
+</section>

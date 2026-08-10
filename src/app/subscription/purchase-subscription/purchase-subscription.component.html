@@ -1,0 +1,19 @@
+<section class="form-page">
+  <h2>Purchase Subscription</h2>
+  <form (ngSubmit)="submit()">
+    <label>
+      User ID
+      <input type="text" [(ngModel)]="userId" name="userId" required />
+    </label>
+    <label>
+      Plan ID
+      <input type="text" [(ngModel)]="planId" name="planId" required />
+    </label>
+    <label>
+      Next Billing Date
+      <input type="date" [(ngModel)]="nextBillingDate" name="nextBillingDate" required />
+    </label>
+    <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <button type="submit">Purchase</button>
+  </form>
+</section>

@@ -1,0 +1,33 @@
+.form-page {
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid #e1e4eb;
+  max-width: 520px;
+}
+
+.form-page label {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.form-page input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.form-page .error {
+  color: #b02a37;
+  margin-bottom: 14px;
+}
+
+.form-page button {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 10px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+}

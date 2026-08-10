@@ -1,0 +1,6 @@
+<section class="renew-page">
+  <h2>Renew Subscription</h2>
+  <p>Subscription ID: {{ subscriptionId }}</p>
+  <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+  <button type="button" (click)="renew()">Renew</button>
+</section>

@@ -1,0 +1,8 @@
+<section class="list-page">
+  <h2>Services</h2>
+  <div *ngFor="let service of services" class="card">
+    <h3>{{ service.name }}</h3>
+    <p>{{ service.description }}</p>
+    <a [routerLink]="['/services', service.id, 'plans']">View Plans</a>
+  </div>
+</section>

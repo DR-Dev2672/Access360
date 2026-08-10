@@ -1,0 +1,23 @@
+<section class="auth-page">
+  <h2>Register</h2>
+  <form (ngSubmit)="submit()">
+    <label>
+      First Name
+      <input type="text" [(ngModel)]="firstName" name="firstName" required />
+    </label>
+    <label>
+      Last Name
+      <input type="text" [(ngModel)]="lastName" name="lastName" required />
+    </label>
+    <label>
+      Email
+      <input type="email" [(ngModel)]="email" name="email" required />
+    </label>
+    <label>
+      Password
+      <input type="password" [(ngModel)]="password" name="password" required />
+    </label>
+    <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <button type="submit">Register</button>
+  </form>
+</section>

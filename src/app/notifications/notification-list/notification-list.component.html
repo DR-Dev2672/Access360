@@ -1,0 +1,8 @@
+<section class="list-page">
+  <h2>Notifications</h2>
+  <div *ngFor="let notification of notifications" class="card">
+    <div><strong>{{ notification.title }}</strong></div>
+    <div>{{ notification.message }}</div>
+    <div><strong>Status:</strong> {{ notification.read ? 'Read' : 'Unread' }}</div>
+  </div>
+</section>

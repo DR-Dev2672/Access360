@@ -1,0 +1,8 @@
+<section class="profile-page" *ngIf="profile">
+  <h2>Profile</h2>
+  <div class="profile-item"><strong>Name:</strong> {{ profile.firstName }} {{ profile.lastName }}</div>
+  <div class="profile-item"><strong>Email:</strong> {{ profile.email }}</div>
+  <div class="profile-item"><strong>Role:</strong> {{ profile.role }}</div>
+  <div class="profile-item"><strong>Joined:</strong> {{ profile.createdAt | date }}</div>
+  <a routerLink="/profile/edit" class="button">Edit Profile</a>
+</section>

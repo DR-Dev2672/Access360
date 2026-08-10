@@ -1,0 +1,35 @@
+<section class="subscriptions-page">
+  <header>
+    <h2>Subscriptions</h2>
+    <p>Review and manage all active plans.</p>
+  </header>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Plan</th>
+        <th>Status</th>
+        <th>Next Billing</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let subscription of subscriptions">
+        <td>{{ subscription.name }}</td>
+        <td>{{ subscription.plan }}</td>
+        <td>
+          <span class="status" [ngClass]="subscription.status">{{ subscription.status }}</span>
+        </td>
+        <td>{{ subscription.nextBillingDate }}</td>
+        <td class="actions">
+          <button type="button" (click)="edit(subscription)">Edit</button>
+          <button type="button" (click)="toggleStatus(subscription)">
+            {{ subscription.status === 'active' ? 'Pause' : 'Activate' }}
+          </button>
+          <button type="button" (click)="cancel(subscription)">Cancel</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</section>

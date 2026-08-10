@@ -1,0 +1,42 @@
+<section class="subscription-form-page">
+  <header>
+    <h2>{{ isEditMode ? 'Edit Subscription' : 'Create Subscription' }}</h2>
+  </header>
+
+  <form [formGroup]="subscriptionForm" (ngSubmit)="submit()" novalidate>
+    <label>
+      Name
+      <input type="text" formControlName="name" placeholder="Subscription name" />
+      <span class="error" *ngIf="subscriptionForm.get('name')?.invalid && subscriptionForm.get('name')?.touched">
+        Name is required and must be at least 3 characters.
+      </span>
+    </label>
+
+    <label>
+      Plan
+      <select formControlName="plan">
+        <option *ngFor="let plan of plans" [value]="plan">{{ plan }}</option>
+      </select>
+    </label>
+
+    <label>
+      Status
+      <select formControlName="status">
+        <option *ngFor="let status of statuses" [value]="status">{{ status }}</option>
+      </select>
+    </label>
+
+    <label>
+      Next Billing Date
+      <input type="date" formControlName="nextBillingDate" />
+      <span class="error" *ngIf="subscriptionForm.get('nextBillingDate')?.invalid && subscriptionForm.get('nextBillingDate')?.touched">
+        Next billing date is required.
+      </span>
+    </label>
+
+    <div class="actions">
+      <button type="submit">{{ isEditMode ? 'Update' : 'Create' }}</button>
+      <button type="button" class="secondary" (click)="cancel()">Cancel</button>
+    </div>
+  </form>
+</section>

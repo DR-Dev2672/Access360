@@ -1,0 +1,10 @@
+<section class="list-page">
+  <h2>Plans</h2>
+  <div *ngFor="let plan of plans" class="card">
+    <h3>{{ plan.name }}</h3>
+    <p>{{ plan.description }}</p>
+    <div><strong>Price:</strong> {{ plan.price | currency }}</div>
+    <div><strong>Interval:</strong> {{ plan.interval }}</div>
+    <a [routerLink]="['/subscriptions/purchase']">Purchase</a>
+  </div>
+</section>

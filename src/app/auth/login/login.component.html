@@ -1,0 +1,15 @@
+<section class="auth-page">
+  <h2>Login</h2>
+  <form (ngSubmit)="submit()">
+    <label>
+      Email
+      <input type="email" [(ngModel)]="email" name="email" required />
+    </label>
+    <label>
+      Password
+      <input type="password" [(ngModel)]="password" name="pass word" required />
+    </label>
+    <div class="error" *ngIf="errorMessage">{{ errorMessage }}</div>
+    <button type="submit">Login</button>
+  </form>
+</section>

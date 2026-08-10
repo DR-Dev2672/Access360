@@ -1,0 +1,9 @@
+<section class="list-page">
+  <h2>My Subscriptions</h2>
+  <div *ngFor="let subscription of subscriptions" class="card">
+    <div><strong>Subscription ID:</strong> {{ subscription.id }}</div>
+    <div><strong>Status:</strong> {{ subscription.status }}</div>
+    <div><strong>Next Billing:</strong> {{ subscription.nextBillingDate }}</div>
+    <a [routerLink]="['/subscriptions', subscription.id, 'renew']">Renew</a>
+  </div>
+</section>
